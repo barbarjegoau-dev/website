@@ -1,0 +1,29 @@
+{
+  "name": "nexus-shop",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "shop",
+    "digital-products",
+    "forum",
+    "admin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "description": "NexusShop - Full-featured digital products store with admin panel, forum, and user accounts",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.11.1",
+    "better-sqlite3-session-store": "^0.1.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "multer": "^2.2.0"
+  }
+}
